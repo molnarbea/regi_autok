@@ -1,0 +1,75 @@
+#fotartalom{
+    display: grid;
+    grid-template-rows: auto;
+    grid-template-columns: auto auto 1fr;
+    grid-template-areas: 
+    "h h h"
+    "n n n"
+    "KB HF jobb"
+    "f f f"
+    ;
+    margin: auto;
+    width: 80%;
+}
+#h{
+    grid-area: h;
+    color: green;
+    font-size: 25px;
+    height: 100px;
+}
+#n{
+    grid-area: n;
+    background-color: green;
+    padding: 20px;
+}
+#n a{
+    color: white;
+    background-color: green;
+    text-decoration: none;
+    padding: 15px;
+}
+#KB{
+    grid-area: KB;
+    border: 1px solid black;
+    margin: 5px;
+}
+#KB h1,#HF h1{
+    background-color: rgb(226, 220, 220);
+    color: green;
+    margin-top: 0px;
+}
+#KB img, #HF img{
+    width: 300px;
+    margin-left: 50px;
+    margin-right: 50px;
+    border: 1px solid black;
+    padding: 5px;
+}
+#KB p, #HF p{
+    text-align: justify;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+#HF{
+    grid-area: HF;
+    border: 1px solid black;
+    margin: 5px;
+}
+#jobb{
+    margin: 5px;
+    grid-area: jobb;
+}
+#f{
+    grid-area: f;
+    color: green;
+    text-align: center;
+}
+#jobb img{
+    display: block;
+    width: 300px;
+    height: auto;
+    border: 1px solid black;
+    padding: 5px;
+    float: right;
+}
+
